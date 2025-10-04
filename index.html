@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuहार 🙏 | Restaurant & Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <span>Manuहार 🙏</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars">≡</i>
+                </div>
+                <div class="cart-icon">
+                    <a href="#" id="cart-btn">🛒</a>
+                    <span class="cart-count">0</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Enjoy Delicious Food In A Beautiful Place</h1>
+                <p>Experience the authentic taste of gourmet cuisine prepared by our expert chefs using the finest ingredients.</p>
+                <a href="#menu" class="btn">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">🍲</div>
+                        <h3>Quality Food</h3>
+                        <p>We use only the finest ingredients, locally sourced whenever possible, to create our delicious dishes.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">👨‍🍳</div>
+                        <h3>Expert Chefs</h3>
+                        <p>Our team of experienced chefs combines traditional techniques with modern innovation.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🛎️</div>
+                        <h3>Excellent Service</h3>
+                        <p>Our friendly staff is dedicated to providing you with an exceptional dining experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Menu Section -->
+        <section class="menu" id="menu">
+            <div class="container">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="menu-tabs">
+                    <div class="menu-tab active" data-target="all">All</div>
+                    <div class="menu-tab" data-target="breakfast">Breakfast</div>
+                    <div class="menu-tab" data-target="lunch">Lunch</div>
+                    <div class="menu-tab" data-target="dinner">Dinner</div>
+                    <div class="menu-tab" data-target="dessert">Dessert</div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="breakfast">
+                        <div class="menu-img">
+                            <img src="images/paneer_tikka.jpg" alt="Paneer Tikka Masala">
+                        </div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <h3>Paneer Tikka Masala</h3>
+                                <div class="menu-price">$12.99</div>
+                            </div>
+                            <div class="menu-text">
+                                ... is a restaurant-style gravy made using grilled Indian Cottage Cheese or Paneer, bell peppers and onions. 
+                            </div>
+                            <div class="menu-cart">
+                                <button class="add-cart">Add to Cart</button>
+                                <div class="menu-rating">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="lunch">
+                        <div class="menu-img">
+                            <img src="images/grill_salmon.avif" alt="Grilled Salmon">
+                        </div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <h3>Grilled Salmon</h3>
+                                <div class="menu-price">$24.99</div>
+                            </div>
+                            <div class="menu-text">
+                                Fresh salmon fillet grilled to perfection, served with seasonal vegetables and lemon butter sauce.
+                            </div>
+                            <div class="menu-cart">
+                                <button class="add-cart">Add to Cart</button>
+                                <div class="menu-rating">★★★★☆</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="dinner">
+                        <div class="menu-img">
+                            <img src="images/chiken_lolipop.jpg" alt="Chicken Lolipop">
+                        </div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <h3>Chicken Lolipop</h3>
+                                <div class="menu-price">$29.99</div>
+                            </div>
+                            <div class="menu-text">
+                                Better than restaurant chicken lollipop where chicken drumettes are marinated with spices and fried ...
+                            </div>
+                            <div class="menu-cart">
+                                <button class="add-cart">Add to Cart</button>
+                                <div class="menu-rating">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="dessert">
+                        <div class="menu-img">
+                            <img src="images/chocolate_fondant.jpg" alt="Chocolate Fondant">
+                        </div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <h3>Chocolate Fondant</h3>
+                                <div class="menu-price">$9.99</div>
+                            </div>
+                            <div class="menu-text">
+                                Warm chocolate cake with a molten center, served with vanilla ice cream and fresh berries.
+                            </div>
+                            <div class="menu-cart">
+                                <button class="add-cart">Add to Cart</button>
+                                <div class="menu-rating">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="breakfast">
+                        <div class="menu-img">
+                            <img src="images/egg_benedict.jpg" alt="Eggs Benedict">
+                        </div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <h3>Eggs Benedict</h3>
+                                <div class="menu-price">$14.99</div>
+                            </div>
+                            <div class="menu-text">
+                                English muffin topped with Canadian bacon, poached eggs, and hollandaise sauce.
+                            </div>
+                            <div class="menu-cart">
+                                <button class="add-cart">Add to Cart</button>
+                                <div class="menu-rating">★★★★☆</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="lunch">
+                        <div class="menu-img">
+                            <img src="images/chicken_caesar.jpg" alt="Chicken Caesar Salad">
+                        </div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <h3>Chicken Caesar Salad</h3>
+                                <div class="menu-price">$16.99</div>
+                            </div>
+                            <div class="menu-text">
+                                Crisp romaine lettuce, grilled chicken, croutons, parmesan cheese, and our special Caesar dressing.
+                            </div>
+                            <div class="menu-cart">
+                                <button class="add-cart">Add to Cart</button>
+                                <div class="menu-rating">★★★★☆</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-btn">
+                    <a href="#" class="btn">View Full Menu</a>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonial-slider">
+                    <div class="testimonial active">
+                        <div class="testimonial-img">
+                            <img src="images/customer.jpg" alt="Customer 1">
+                        </div>
+                        <div class="testimonial-text">
+                            "The food here is absolutely amazing! Every dish is prepared with so much care and attention to detail. The ambiance is wonderful and the service is top-notch. Definitely my favorite restaurant in town!"
+                        </div>
+                        <div class="testimonial-author">Sarah Johnson</div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-img">
+                            <img src="images/customer.jpg" alt="Customer 2">
+                        </div>
+                        <div class="testimonial-text">
+                            "I've been coming here for years and have never been disappointed. The menu is diverse, the ingredients are fresh, and the staff is always friendly. Their chocolate fondant is to die for!"
+                        </div>
+                        <div class="testimonial-author">Michael Brown</div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-img">
+                            <img src="images/customer.jpg" alt="Customer 3">
+                        </div>
+                        <div class="testimonial-text">
+                            "Perfect place for a romantic dinner or a family celebration. The atmosphere is cozy, the food is delicious, and the prices are reasonable. I highly recommend trying their beef tenderloin!"
+                        </div>
+                        <div class="testimonial-author">Emily Wilson</div>
+                    </div>
+                    <div class="slider-controls">
+                        <ul class="slider-dots">
+                            <li class="slider-dot active" data-slide="0"></li>
+                            <li class="slider-dot" data-slide="1"></li>
+                            <li class="slider-dot" data-slide="2"></li>
+                        </ul>
+                        <div class="slider-nav">
+                            <button class="prev-slide">←</button>
+                            <button class="next-slide">→</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Gallery Section -->
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Our Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/gallery1.jpg" alt="Gallery Image 1">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery2.jpg" alt="Gallery Image 2">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery3.jpg" alt="Gallery Image 3">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery4.jpg" alt="Gallery Image 4">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery5.jpg" alt="Gallery Image 5">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery6.jpg" alt="Gallery Image 6">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery7.jpg" alt="Gallery Image 7">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery8.jpg" alt="Gallery Image 8">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search">🔍</i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-container">
+                    <div class="about-content">
+                        <h2>Our Story</h2>
+                        <p>Manuहार 🙏 was founded in 2004 with a simple mission: to create extraordinary food in a welcoming environment. What started as a small cafe has grown into one of the most beloved restaurants in the city.</p>
+                        <p>Our passion for culinary excellence drives everything we do. We believe in using only the finest ingredients, supporting local farmers, and creating dishes that delight all the senses.</p>
+                        <p>Over the years, we've built a team of talented chefs and friendly staff who share our commitment to quality and service. Together, we strive to make every visit to Savory Delights a memorable experience.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-num">20+</div>
+                                <div class="stat-text">Years of Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num">50+</div>
+                                <div class="stat-text">Menu Items</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num">15k+</div>
+                                <div class="stat-text">Happy Customers</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-img">
+                        <img src="images/gallery3.jpg" alt="Restaurant Interior">
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">📍</div>
+                                <div class="contact-text">
+                                    <h4>Location</h4>
+                                    <p>Jagatpura, Jaipur</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📞</div>
+                                <div class="contact-text">
+                                    <h4>Call Us</h4>
+                                    <p>+91 1234567890</p>
+                                    <p>+91 1234567890</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">✉️</div>
+                                <div class="contact-text">
+                                    <h4>Email Us</h4>
+                                    <p>info@manuhaar.com</p>
+                                    <p>reservations@manuhaar.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-hours">
+                            <h3>Opening Hours</h3>
+                            <div class="hours-item">
+                                <span>Monday - Friday</span>
+                                <span>8:00 AM - 10:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Saturday</span>
+                                <span>9:00 AM - 11:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Sunday</span>
+                                <span>10:00 AM - 9:00 PM</span>
+                            </div>
+                        </div>
+                        <ul class="social-links">
+                            <li><a href="#"><i class="fab fa-facebook-f">f</i></a></li>
+                            <li><a href="#"><i class="fab fa-twitter">t</i></a></li>
+                            <li><a href="#"><i class="fab fa-instagram">i</i></a></li>
+                            <li><a href="#"><i class="fab fa-pinterest-p">p</i></a></li>
+                        </ul>
+                    </div>
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" class="form-control" required></textarea>
+                            </div>
+                            <button type="submit" class="btn form-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-about">
+                        <a href="#" class="footer-logo">Manuहार 🙏</a>
+                        <p>We are dedicated to providing our customers with the best dining experience. From our kitchen to your table, every dish is prepared with love and care.</p>
+                        <ul class="social-links">
+                            <li><a href="#"><i class="fab fa-facebook-f">f</i></a></li>
+                            <li><a href="#"><i class="fab fa-twitter">t</i></a></li>
+                            <li><a href="#"><i class="fab fa-instagram">i</i></a></li>
+                            <li><a href="#"><i class="fab fa-pinterest-p">p</i></a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-gallery">
+                        <h3 class="footer-title">Gallery</h3>
+                        <div class="footer-gallery">
+                            <div class="footer-gallery-item">
+                                <img src="images/gallery1.jpg" alt="Footer Gallery 1">
+                            </div>
+                            <div class="footer-gallery-item">
+                                <img src="images/gallery2.jpg" alt="Footer Gallery 2">
+                            </div>
+                            <div class="footer-gallery-item">
+                                <img src="images/gallery3.jpg" alt="Footer Gallery 3">
+                            </div>
+                            <div class="footer-gallery-item">
+                                <img src="images/gallery4.jpg" alt="Footer Gallery 4">
+                            </div>
+                            <div class="footer-gallery-item">
+                                <img src="images/gallery5.jpg" alt="Footer Gallery 5">
+                            </div>
+                            <div class="footer-gallery-item">
+                                <img src="images/gallery6.jpg" alt="Footer Gallery 6">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-newsletter">
+                        <h3 class="footer-title">Newsletter</h3>
+                        <p>Subscribe to our newsletter to get the latest updates on our menu, special offers, and events.</p>
+                        <form class="newsletter-form">
+                            <input type="email" class="newsletter-input" placeholder="Your Email Address">
+                            <button type="submit" class="newsletter-btn">→</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2025 Manuहार 🙏. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    
+        <!-- Cart Modal -->
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-cart">×</button>
+            </div>
+            <div class="cart-items">
+                <!-- Cart items will be added here dynamically -->
+            </div>
+            <div class="cart-total">
+                <div class="total-text">Total: $0.00</div>
+                <div class="cart-buttons">
+                    <button class="cart-btn clear-btn">Clear</button>
+                    <button class="cart-btn checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    
+        <!-- Overlay -->
+        <div class="overlay"></div>
+    
+        <!-- Scroll Up Button -->
+        <div class="scroll-up">↑</div>
+    
+        <!-- JavaScript -->
+        <script src = "script.js"></script>
+    </body>
+    </html>
